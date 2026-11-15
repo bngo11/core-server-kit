@@ -13,7 +13,7 @@ SLOT=15
 LICENSE="POSTGRESQL GPL-2"
 DESCRIPTION="PostgreSQL RDBMS"
 HOMEPAGE="https://www.postgresql.org/"
-SRC_URI="https://ftp.postgresql.org/pub/source/v15.19/postgresql-15.19.tar.bz2 -> postgresql-15.19.tar.bz2"
+SRC_URI="https://ftp.postgresql.org/pub/source/v15.20/postgresql-15.20.tar.bz2 -> postgresql-15.20.tar.bz2"
 
 IUSE="debug doc icu kerberos ldap llvm lz4 nls pam perl python +readline selinux +server ssl static-libs tcl uuid xml zlib"
 

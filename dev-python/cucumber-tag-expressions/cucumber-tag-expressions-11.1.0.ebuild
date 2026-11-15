@@ -7,11 +7,11 @@ inherit distutils-r1
 
 DESCRIPTION="Provides a tag-expression parser and evaluation logic for cucumber/behave"
 HOMEPAGE="None https://pypi.org/project/cucumber-tag-expressions/"
-SRC_URI="https://files.pythonhosted.org/packages/50/e0/c2741558040293465d615a4f2555e9180c54a559119b96ff0251dda5fa90/cucumber_tag_expressions-11.0.1.tar.gz -> cucumber_tag_expressions-11.0.1.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/68/23/2044f820267ee84eb0fed7b262c0435f1535237d816c9b5033f6d5fb853d/cucumber_tag_expressions-11.1.0.tar.gz -> cucumber_tag_expressions-11.1.0.tar.gz"
 
 DEPEND=""
 IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/cucumber_tag_expressions-11.0.1"
+S="${WORKDIR}/cucumber_tag_expressions-11.1.0"
