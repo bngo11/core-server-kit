@@ -7,7 +7,7 @@ inherit distutils-r1
 
 DESCRIPTION=""
 HOMEPAGE="https://github.com/aws/aws-cli"
-SRC_URI="https://github.com/aws/aws-cli/tarball/3043cf720197e3f88fb70b4928f09b044c66b02d -> aws-cli-2.42.1-3043cf7.tar.gz
+SRC_URI="https://github.com/aws/aws-cli/tarball/3a4ffa246953d13405ae031d58966350e650d08c -> aws-cli-2.42.5-3a4ffa2.tar.gz
 "
 
 DEPEND=""

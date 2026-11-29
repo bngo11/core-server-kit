@@ -9,12 +9,12 @@ USE_PHP="php7-4 php8-0 php8-1 php8-2"
 inherit php-ext-pecl-r3
 
 DESCRIPTION="MongoDB database driver for PHP"
-SRC_URI="https://github.com/mongodb/mongo-php-driver/tarball/af2aae91b8140114c1cf0ed894cbf1ac715e77a9 -> mongo-php-driver-2.5.8-af2aae9.tar.gz"
+SRC_URI="https://github.com/mongodb/mongo-php-driver/tarball/d9e47712cfe29cab0fed2523cefca71751dd7a9c -> mongo-php-driver-2.5.9-d9e4771.tar.gz"
 LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="*"
 
-SRC_URI="https://github.com/mongodb/mongo-php-driver/tarball/af2aae91b8140114c1cf0ed894cbf1ac715e77a9 -> mongo-php-driver-2.5.8-af2aae9.tar.gz"
+SRC_URI="https://github.com/mongodb/mongo-php-driver/tarball/d9e47712cfe29cab0fed2523cefca71751dd7a9c -> mongo-php-driver-2.5.9-d9e4771.tar.gz"
 
 IUSE="sasl test"
 

@@ -7,8 +7,8 @@ inherit cargo user
 DESCRIPTION="A lightning-fast search engine that fits effortlessly into your apps, websites, and workflow"
 HOMEPAGE="https://www.meilisearch.com/"
 SRC_URI="
-	https://github.com/meilisearch/meilisearch/tarball/1b782653f25c6ff70084c1a510cd6d2608af458d -> meilisearch-1.57.0-1b78265.tar.gz
-	https://direct.funtoo.org/ca/e6/d0/cae6d0c33054b6e6605059a0a700a0f683af82369aa96ee7181974e61c076bf62b6bc5544b56c6dce0a75990f8265943a40928f387b2e2a0263f0642a518cba6 -> meilisearch-1.57.0-funtoo-crates-bundle-e9417c2f01857849725446add2403802fa4c47ee0ae6e4bfbe1b88d1ea958a698f39b2512167911075361d0b1ef9d5b2929e385ef5c6d4cbb44cfaa943f10b89.tar.gz
+	https://github.com/meilisearch/meilisearch/tarball/36dabf361a17c223e91cadc8ecf0378e90affc4b -> meilisearch-1.58.0-36dabf3.tar.gz
+	https://direct.funtoo.org/f5/9c/12/f59c1201342f8b1c7740f346f05fd329188652bc8c50da27c5300ac56614e12266fa9ec6ea4d3d282b2d0e00426afe88b1adfc31c9b70887497db8a8c217dd6a -> meilisearch-1.58.0-funtoo-crates-bundle-e9417c2f01857849725446add2403802fa4c47ee0ae6e4bfbe1b88d1ea958a698f39b2512167911075361d0b1ef9d5b2929e385ef5c6d4cbb44cfaa943f10b89.tar.gz
 	https://clrd.ninjal.ac.jp/unidic_archive/cwj/2.1.2/unidic-mecab-2.1.2_src.zip -> unidic-mecab-2.1.2_src.zip
 	mini-dashboard? ( https://github.com/meilisearch/mini-dashboard/releases/download/v0.4.2/build.zip -> meilisearch-mini-dashboard-6a8a76d9ed79357959bc6d4e3816f753a605a27b.zip )
 "
@@ -24,7 +24,7 @@ BDEPEND="
 	virtual/rust
 "
 
-S="${WORKDIR}/meilisearch-meilisearch-1b78265"
+S="${WORKDIR}/meilisearch-meilisearch-36dabf3"
 
 MEILI_DATA_DIR="/var/lib/${PN}"
 
@@ -65,7 +65,7 @@ src_configure() {
 }
 
 src_compile() {
-	export VERGEN_GIT_SHA="1b782653f25c6ff70084c1a510cd6d2608af458d"
+	export VERGEN_GIT_SHA="36dabf361a17c223e91cadc8ecf0378e90affc4b"
 	export VERGEN_GIT_SEMVER_LIGHTWEIGHT="${PV}"
 
 	cargo build --release -p meilisearch \

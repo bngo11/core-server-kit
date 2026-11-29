@@ -16,7 +16,7 @@ SRC_URI="
 	https://github.com/awslabs/aws-c-event-stream/tarball/d32600bfecc6616cab0c478f96ea5a779f03e05e -> aws-c-event-stream-1.0.0-d32600b.tar.gz
 	https://github.com/awslabs/aws-c-http/tarball/677d827be6017221fe8afc736ce8d0fbf7442129 -> aws-c-http-1.3.1-677d827.tar.gz
 	https://github.com/awslabs/aws-c-io/tarball/eac372568ea06c999cb26c4db996633c84b4e86d -> aws-c-io-1.1.2-eac3725.tar.gz
-	https://github.com/awslabs/aws-c-mqtt/tarball/770376de6a4a3255f14389828cd9092cecb63578 -> aws-c-mqtt-1.1.3-770376d.tar.gz
+	https://github.com/awslabs/aws-c-mqtt/tarball/583838b578d75ee8cb20d6f3a2fbbfbb1bca5a16 -> aws-c-mqtt-1.1.4-583838b.tar.gz
 	https://github.com/awslabs/aws-c-s3/tarball/bc923d67e7aa85fa715c46bd95c0c5711148873c -> aws-c-s3-1.5.2-bc923d6.tar.gz
 	https://github.com/awslabs/aws-c-sdkutils/tarball/66a79c011dbe057fcc6e9620f93a52c2c29843e8 -> aws-c-sdkutils-1.0.1-66a79c0.tar.gz
 	https://github.com/awslabs/aws-checksums/tarball/12cd22e81543b8547132762023076ab6afa25559 -> aws-checksums-1.0.1-12cd22e.tar.gz
