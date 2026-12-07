@@ -8,7 +8,7 @@ inherit distutils-r1
 DESCRIPTION="Python bindings for the AWS Common Runtime"
 HOMEPAGE="https://github.com/awslabs/aws-crt-python"
 SRC_URI="
-	https://github.com/awslabs/aws-crt-python/tarball/0dc522e95c8a2e916581324415be9f2a3b5ee2d4 -> aws-crt-python-0.38.2-0dc522e.tar.gz
+	https://github.com/awslabs/aws-crt-python/tarball/d6581270943532a21dcf55fef288325739c801c8 -> aws-crt-python-0.38.3-d658127.tar.gz
 	https://github.com/awslabs/aws-c-auth/tarball/cf69fb7edf7c973524348bbcecda1b1684de4d5e -> aws-c-auth-1.1.0-cf69fb7.tar.gz
 	https://github.com/awslabs/aws-c-cal/tarball/2441187f3bdbe0f0fe7fa5dd1736be98227ad556 -> aws-c-cal-1.0.0-2441187.tar.gz
 	https://github.com/awslabs/aws-c-common/tarball/cbff09898fe5b41c976e76498b8bc8626e16f562 -> aws-c-common-1.0.7-cbff098.tar.gz
