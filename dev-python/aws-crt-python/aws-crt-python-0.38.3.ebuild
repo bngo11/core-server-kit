@@ -20,7 +20,7 @@ SRC_URI="
 	https://github.com/awslabs/aws-c-s3/tarball/801646a5ee4a7c10bf521180b8a3d588685b7cbe -> aws-c-s3-1.5.3-801646a.tar.gz
 	https://github.com/awslabs/aws-c-sdkutils/tarball/66a79c011dbe057fcc6e9620f93a52c2c29843e8 -> aws-c-sdkutils-1.0.1-66a79c0.tar.gz
 	https://github.com/awslabs/aws-checksums/tarball/12cd22e81543b8547132762023076ab6afa25559 -> aws-checksums-1.0.1-12cd22e.tar.gz
-	https://github.com/awslabs/aws-lc/tarball/4378134b6206a0a0fa62f31367d0729ca0780e4c -> aws-lc-5.15.0-4378134.tar.gz
+	https://github.com/awslabs/aws-lc/tarball/aadfbaa4c5d9ca44715cba9848157354c56c21bb -> aws-lc-5.16.0-aadfbaa.tar.gz
 	https://github.com/aws/s2n-tls/tarball/814e7df1ecdbeb5b0e392747c68936c801447641 -> s2n-tls-1.7.15-814e7df.tar.gz
 "
 
