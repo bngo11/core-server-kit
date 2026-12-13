@@ -10,7 +10,7 @@ inherit php-ext-pecl-r3
 
 KEYWORDS="*"
 
-SRC_URI="https://github.com/php-amqp/php-amqp/tarball/f2df48496693f8aa2942fad3606838149deb82ea -> php-amqp-2.2.0-f2df484.tar.gz"
+SRC_URI="https://github.com/php-amqp/php-amqp/tarball/677fb3066483d74afd5598f7278a192fa391d07f -> php-amqp-2.3.0-677fb30.tar.gz"
 
 DESCRIPTION="PHP Bindings for AMQP 0-9-1 compatible brokers"
 LICENSE="PHP-3.01"
