@@ -9,9 +9,9 @@ DESCRIPTION="Python bindings for the AWS Common Runtime"
 HOMEPAGE="https://github.com/awslabs/aws-crt-python"
 SRC_URI="
 	https://github.com/awslabs/aws-crt-python/tarball/d6581270943532a21dcf55fef288325739c801c8 -> aws-crt-python-0.38.3-d658127.tar.gz
-	https://github.com/awslabs/aws-c-auth/tarball/e7aab8cc40218f0cdba895c44f21b821516b8327 -> aws-c-auth-1.2.0-e7aab8c.tar.gz
+	https://github.com/awslabs/aws-c-auth/tarball/24bae874ee6964b56f1ccc9aac6cae220f699907 -> aws-c-auth-1.2.1-24bae87.tar.gz
 	https://github.com/awslabs/aws-c-cal/tarball/2441187f3bdbe0f0fe7fa5dd1736be98227ad556 -> aws-c-cal-1.0.0-2441187.tar.gz
-	https://github.com/awslabs/aws-c-common/tarball/cbff09898fe5b41c976e76498b8bc8626e16f562 -> aws-c-common-1.0.7-cbff098.tar.gz
+	https://github.com/awslabs/aws-c-common/tarball/0bd1085c424a3040bb7061f34a9f66f0d8f0ab8c -> aws-c-common-1.0.8-0bd1085.tar.gz
 	https://github.com/awslabs/aws-c-compression/tarball/891312c058e69a4d55f569f79dde1ee221982532 -> aws-c-compression-1.0.0-891312c.tar.gz
 	https://github.com/awslabs/aws-c-event-stream/tarball/d32600bfecc6616cab0c478f96ea5a779f03e05e -> aws-c-event-stream-1.0.0-d32600b.tar.gz
 	https://github.com/awslabs/aws-c-http/tarball/d73ecbe0fa253af42d74a349c077c6406d2edaf0 -> aws-c-http-1.3.2-d73ecbe.tar.gz
@@ -20,7 +20,7 @@ SRC_URI="
 	https://github.com/awslabs/aws-c-s3/tarball/801646a5ee4a7c10bf521180b8a3d588685b7cbe -> aws-c-s3-1.5.3-801646a.tar.gz
 	https://github.com/awslabs/aws-c-sdkutils/tarball/66a79c011dbe057fcc6e9620f93a52c2c29843e8 -> aws-c-sdkutils-1.0.1-66a79c0.tar.gz
 	https://github.com/awslabs/aws-checksums/tarball/12cd22e81543b8547132762023076ab6afa25559 -> aws-checksums-1.0.1-12cd22e.tar.gz
-	https://github.com/awslabs/aws-lc/tarball/3368c472b359e47089b28c3d66937eb55bcbe75e -> aws-lc-5.17.0-3368c47.tar.gz
+	https://github.com/awslabs/aws-lc/tarball/aab3ef02096e74352532e22ed1664588d65aad90 -> aws-lc-5.18.0-aab3ef0.tar.gz
 	https://github.com/aws/s2n-tls/tarball/a2b91239cc587b818c4d44b6a369410be27350f1 -> s2n-tls-1.7.16-a2b9123.tar.gz
 "
 
