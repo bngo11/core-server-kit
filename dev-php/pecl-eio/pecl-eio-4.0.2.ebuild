@@ -18,7 +18,7 @@ inherit php-ext-pecl-r3
 
 KEYWORDS="*"
 
-SRC_URI="https://github.com/rosmanov/pecl-eio/tarball/57fca9e6ab6155fa80e968c5eb801e02e05f6a1a -> pecl-eio-4.0.1-57fca9e.tar.gz"
+SRC_URI="https://github.com/rosmanov/pecl-eio/tarball/138201a1ec6b0d8439e1e07077ec8e7e5807026a -> pecl-eio-4.0.2-138201a.tar.gz"
 
 LICENSE="PHP-3.01"
 

@@ -17,7 +17,7 @@ inherit php-ext-pecl-r3
 
 KEYWORDS="*"
 
-SRC_URI="https://github.com/php/pecl-mail-mailparse/tarball/949997fdac5659efb2a9dc9a9c83f44fb5ca4696 -> pecl-mail-mailparse-3.2.2-949997f.tar.gz"
+SRC_URI="https://github.com/php/pecl-mail-mailparse/tarball/8447d5a3175b1e9c66886be8396eefc9b667996b -> pecl-mail-mailparse-3.2.3-8447d5a.tar.gz"
 
 DESCRIPTION="PHP extension for parsing and working with RFC822 and MIME compliant messages"
 LICENSE="PHP-3.01"

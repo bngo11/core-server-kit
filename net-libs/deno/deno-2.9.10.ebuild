@@ -6,8 +6,8 @@ inherit cargo
 
 DESCRIPTION="A modern runtime for JavaScript and TypeScript."
 HOMEPAGE="https://github.com/denoland/deno"
-SRC_URI="https://github.com/denoland/deno/tarball/2dd4b99cebf52880ce1a8549fb4bdb2b5850335f -> deno-2.9.9-2dd4b99.tar.gz
-https://direct.funtoo.org/bc/bf/67/bcbf673f80fabb388647ee822d7360f4384af3cb3ab7ba7e43f91b72c98c7aa186371f53502f6a624071901c2bfa1a2323469dda2dc9d70e2c6570825914f35d -> deno-2.9.9-funtoo-crates-bundle-20f7a3303d3b91cc76bf26df88263f62b90969ae6010ab55bc048e1d29dd1dc526ac411b46cdb31f08ec6c15f8a82d7e55c27aab6dc6762e7bc6944269bf8dce.tar.gz"
+SRC_URI="https://github.com/denoland/deno/tarball/1765cc7e12d0fc7a8a6c4f13196ac36cacf86d9c -> deno-2.9.10-1765cc7.tar.gz
+https://direct.funtoo.org/c4/76/91/c47691d58cacd73af17ec4bd815fd5ba2e968f63ad9673bdfe22fb08b11105085c3210bae4b2c9081068fe9ad62c01f6613e2f8db2fcd602092951fb89c907fc -> deno-2.9.10-funtoo-crates-bundle-0c1579914b186966e84071cd63ccb15166ea635c91d45823dceba6c1971baa4e1edd126b04fbecc7de0eda581f563d8abf4aa0dfbb91da8de7f96f0108124f13.tar.gz"
 
 LICENSE="MIT"
 SLOT="0"

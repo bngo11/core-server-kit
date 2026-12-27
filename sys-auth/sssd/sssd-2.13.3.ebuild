@@ -13,7 +13,7 @@ inherit autotools flag-o-matic linux-info optfeature plocale \
 
 DESCRIPTION="System Security Services Daemon provides access to identity and authentication"
 HOMEPAGE="https://pagure.io/SSSD/sssd"
-SRC_URI="https://github.com/SSSD/sssd/tarball/6254a5c7999014f09ea4d1131d3b8a83daf89cb9 -> sssd-2.13.2-6254a5c.tar.gz"
+SRC_URI="https://github.com/SSSD/sssd/tarball/00ce80c3deaa9795ebde373a1027150dc659d9f2 -> sssd-2.13.3-00ce80c.tar.gz"
 KEYWORDS="*"
 LICENSE="GPL-3"
 SLOT="0"
@@ -87,7 +87,7 @@ PATCHES=(
 	"${FILESDIR}"/"${PN}-2.9.1-conditional-python-install.patch"
 )
 
-S="${WORKDIR}/SSSD-sssd-6254a5c"
+S="${WORKDIR}/SSSD-sssd-00ce80c"
 
 
 pkg_setup() {

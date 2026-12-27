@@ -17,7 +17,7 @@ LICENSE="PHP-3.01"
 SLOT="0"
 KEYWORDS="*"
 
-SRC_URI="https://github.com/phpredis/phpredis/tarball/df4fab2de7fc327c54c94a13af2b9542e4fbd720 -> phpredis-6.3.0-df4fab2.tar.gz"
+SRC_URI="https://github.com/phpredis/phpredis/tarball/94d9f04ef060da8c19d62b9566ac8d62ff7f5a83 -> phpredis-6.4.0-94d9f04.tar.gz"
 
 IUSE="igbinary +json lz4 +session zstd"
 
