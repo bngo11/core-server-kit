@@ -5,7 +5,7 @@ EAPI=6
 inherit php-pear-r2
 
 DESCRIPTION="Package for generating Excel spreadsheets"
-SRC_URI="https://github.com/pear/Spreadsheet_Excel_Writer/tarball/a4bef3cdfa49b1289c5c5d19a7afd90f0c2b3b68 -> Spreadsheet_Excel_Writer-0.9.11-a4bef3c.tar.gz"
+SRC_URI="https://github.com/pear/Spreadsheet_Excel_Writer/tarball/e665f7969f2e3750da2126a989bbf672c378887a -> Spreadsheet_Excel_Writer-0.9.12-e665f79.tar.gz"
 LICENSE="LGPL-2.1"
 SLOT="0"
 KEYWORDS="*"

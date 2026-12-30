@@ -6,6 +6,6 @@ KEYWORDS=*
 LICENSE=LGPL-2.1
 RDEPEND=>=dev-lang/php-5.4:*[iconv] >=dev-php/PEAR-OLE-0.5-r1 >=dev-php/pear-1.8.1
 SLOT=0
-SRC_URI=https://github.com/pear/Spreadsheet_Excel_Writer/tarball/a4bef3cdfa49b1289c5c5d19a7afd90f0c2b3b68 -> Spreadsheet_Excel_Writer-0.9.11-a4bef3c.tar.gz
+SRC_URI=https://github.com/pear/Spreadsheet_Excel_Writer/tarball/e665f7969f2e3750da2126a989bbf672c378887a -> Spreadsheet_Excel_Writer-0.9.12-e665f79.tar.gz
 _eclasses_=php-pear-r2	479e8a084e98f4d730da647bba3e589e
-_md5_=fa59341171b8d51d8987e7cfec5cff25
+_md5_=34a45266b997c47a58c912a23edce80c
