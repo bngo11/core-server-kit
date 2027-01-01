@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="ACME client"
-HOMEPAGE="None https://pypi.org/project/certbot/"
+HOMEPAGE="https://github.com/certbot/certbot https://pypi.org/project/certbot/"
 SRC_URI="https://files.pythonhosted.org/packages/70/97/ee9e9f49116bc8aa45c9360e92ebda74579308159941c08a05cc8da40689/certbot-5.12.1.tar.gz -> certbot-5.12.1.tar.gz"
 
 DEPEND="dev-python/setuptools[${PYTHON_USEDEP}]"

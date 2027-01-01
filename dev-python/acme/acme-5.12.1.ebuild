@@ -7,7 +7,7 @@ DISTUTILS_USE_PEP517="setuptools"
 inherit distutils-r1
 
 DESCRIPTION="ACME protocol implementation in Python"
-HOMEPAGE="None https://pypi.org/project/acme/"
+HOMEPAGE="https://github.com/certbot/certbot https://pypi.org/project/acme/"
 SRC_URI="https://files.pythonhosted.org/packages/f6/53/a857ec55ef21e9ea929ce34190995d9ef81af06bfd440dc24dd059249bcc/acme-5.12.1.tar.gz -> acme-5.12.1.tar.gz"
 
 DEPEND="dev-python/setuptools[${PYTHON_USEDEP}]"

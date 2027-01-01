@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="Universal Command Line Environment for AWS."
-HOMEPAGE="http://aws.amazon.com/cli/ https://pypi.org/project/awscli/"
+HOMEPAGE="http://aws.amazon.com/cli/ https://github.com/aws/aws-cli https://pypi.org/project/awscli/"
 SRC_URI="https://files.pythonhosted.org/packages/6d/b5/4024da68f7096bc2041f87dfce73b07f24b9cdb0d66cbf77675dfbb290d5/awscli-1.46.3.tar.gz -> awscli-1.46.3.tar.gz"
 
 DEPEND=""
