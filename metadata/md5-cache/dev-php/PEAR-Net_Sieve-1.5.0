@@ -1,0 +1,11 @@
+DEFINED_PHASES=install
+DESCRIPTION=An API for talking to sieve (RFC 3028) servers
+EAPI=6
+HOMEPAGE=https://github.com/roundcube/Net_Sieve
+IUSE=sasl
+KEYWORDS=*
+LICENSE=BSD
+RDEPEND=dev-lang/php:* dev-php/PEAR-PEAR dev-php/PEAR-Net_Socket sasl? ( dev-php/PEAR-Auth_SASL )
+SLOT=0
+SRC_URI=https://github.com/pear/Net_Sieve/tarball/803daf9573165ae69c3c0578ecd819cff3deeb16 -> Net_Sieve-1.5.0-803daf9.tar.gz
+_md5_=15085faf211481590d5034aaa45f573e
