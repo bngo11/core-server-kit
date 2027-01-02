@@ -1,0 +1,6 @@
+type = process
+command = /sbin/rpc.statd -F --no-notify
+smooth-recovery = true
+depends-on: rpcbind
+depends-on: local.target
+depends-on: network.target

@@ -2,7 +2,7 @@
 
 EAPI=7
 
-inherit autotools flag-o-matic linux-info multilib systemd
+inherit autotools dinit flag-o-matic linux-info multilib systemd
 
 DESCRIPTION="NFS client and server daemons"
 HOMEPAGE="http://linux-nfs.org/"
@@ -167,6 +167,13 @@ src_install() {
 
 	keepdir /var/lib/nfs #368505
 	keepdir /var/lib/nfs/v4recovery #603628
+
+	dinit_newservice "${FILESDIR}"/rpc-statd.dinit rpc-statd
+	dinit_newservice "${FILESDIR}"/nfs-client.dinit nfs-client
+	if use nfsv4 ; then
+		dinit_newservice "${FILESDIR}"/rpc-pipefs.dinit rpc-pipefs
+		dinit_newservice "${FILESDIR}"/rpc-idmapd.dinit rpc-idmapd
+	fi
 
 }
 

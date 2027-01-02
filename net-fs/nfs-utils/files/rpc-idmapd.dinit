@@ -1,0 +1,5 @@
+type = process
+command = /usr/sbin/rpc.idmapd -f
+smooth-recovery = true
+depends-on: rpc-pipefs
+depends-on: local.target
