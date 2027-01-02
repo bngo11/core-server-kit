@@ -10,7 +10,7 @@ inherit php-ext-pecl-r3
 
 KEYWORDS="*"
 
-SRC_URI="https://github.com/Imagick/imagick/tarball/70087bab33eab913e99ac77d64d04d1a2fd0b7b0 -> imagick-3.8.1-70087ba.tar.gz"
+SRC_URI="https://github.com/Imagick/imagick/tarball/75308de1833adacf1a77f0f42b1968a33c544eb4 -> imagick-3.8.2-75308de.tar.gz"
 
 DESCRIPTION="PHP wrapper for the ImageMagick library"
 HOMEPAGE="https://pecl.php.net/package/imagick https://github.com/Imagick/imagick"
